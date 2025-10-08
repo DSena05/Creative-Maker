@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <title>Transformo ideias em histórias visuais que conectam e inspiram.</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">
+  <img src="logo.png" alt="Logo Gabriella" />
+</div>
+
+        <div class="title">
+          <h1>Momentos que Contam Histórias</h1>
+          <p>Fotografia, vídeos e edição</p>
+        </div>
+      </div>
+
+      <nav>
+        <button class="filter-btn active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="casamentos">Casamentos</button>
+        <button class="filter-btn" data-filter="imobiliaria">Imobiliária</button>
+        <button class="filter-btn" data-filter="corporativo">Corporativo</button>
+        <button class="filter-btn" data-filter="eventos">Eventos</button>
+        <button class="filter-btn" data-filter="gastronomia">Gastronomia</button>
+        <button class="filter-btn" data-filter="aniversarios">Aniversários</button>
+        <button class="filter-btn" data-filter="estetica">Estética</button>
+        <button class="filter-btn" data-filter="trabalho">Trabalho/Faculdade</button>
+        <button class="filter-btn" data-filter="flutuantes">Flutuantes</button>
+      </nav>
+    </header>
+
+    <main>
+      <div class="grid">
+
+        <!-- 1. Casamentos -->
+        <div class="card" data-category="casamentos" data-media='["/casamento1.JPG","/casamento1.mp4"]'>
+          <div class="thumb">
+            <img src="/casamento1.JPG" alt="Casamento João & Maria">
+            <span class="label">Casamentos</span>
+            <div class="play">▶</div>
+          </div>
+          <div class="meta">
+            <h3>Casamento João & Maria</h3>
+            <p>Edição cinematográfica, 2024</p>
+          </div>
+        </div>
+
+        <!-- 2. Imobiliária / Vídeos Imobiliários -->
+        <div class="card" data-category="imobiliaria" data-media='["media/imobiliaria1.jpg","media/imobiliaria2.mp4"]'>
+          <div class="thumb">
+            <img src="media/imobiliaria1.jpg" alt="Vídeo Imobiliário">
+            <span class="label">Imobiliária</span>
+            <div class="play">▶</div>
+          </div>
+          <div class="meta">
+            <h3>Apartamento Moderno</h3>
+            <p>Tour virtual, 2024</p>
+          </div>
+        </div>
+
+        <!-- 3. Empresas / Vídeos Corporativos -->
+        <div class="card" data-category="corporativo" data-media='["media/corporativo1.jpg","media/corporativo2.mp4"]'>
+          <div class="thumb">
+            <img src="media/corporativo1.jpg" alt="Vídeo Corporativo">
+            <span class="label">Corporativo</span>
+            <div class="play">▶</div>
+          </div>
+          <div class="meta">
+            <h3>Vídeo Institucional</h3>
+            <p>Apresentação empresarial, 2024</p>
+          </div>
+        </div>
+
+        <!-- 4. Eventos -->
+        <div class="card" data-category="eventos" data-media='["media/evento1.jpg","media/evento2.mp4"]'>
+          <div class="thumb">
+            <img src="media/evento1.jpg" alt="Evento">
+            <span class="label">Eventos</span>
+            <div class="play">▶</div>
+          </div>
+          <div class="meta">
+            <h3>Show Musical</h3>
+            <p>Filmagem multicâmera, 2024</p>
+          </div>
+        </div>
+
+        <!-- 5. Restaurantes / Vídeos Gastronômicos -->
+        <div class="card" data-category="gastronomia" data-media='["media/restaurante1.jpg","media/restaurante2.mp4"]'>
+          <div class="thumb">
+            <img src="media/restaurante1.jpg" alt="Vídeo Gastronômico">
+            <span class="label">Gastronomia</span>
+            <div class="play">▶</div>
+          </div>
+          <div class="meta">
+            <h3>Restaurante Gourmet</h3>
+            <p>Apresentação culinária, 2024</p>
+          </div>
+        </div>
+
+        <!-- 6. Aniversários -->
+        <div class="card" data-category="aniversarios" data-media='["media/aniversario1.jpg","media/aniversario2.mp4"]'>
+          <div class="thumb">
+            <img src="media/aniversario1.jpg" alt="Aniversário">
+            <span class="label">Aniversários</span>
+            <div class="play">▶</div>
+          </div>
+          <div class="meta">
+            <h3>Aniversário Infantil</h3>
+            <p>Filmagem temática, 2024</p>
+          </div>
+        </div>
+
+        <!-- 7. Estética -->
+        <div class="card" data-category="estetica" data-media='["media/estetica1.jpg","media/estetica2.mp4"]'>
+          <div class="thumb">
+            <img src="media/estetica1.jpg" alt="Vídeo Estética">
+            <span class="label">Estética</span>
+            <div class="play">▶</div>
+          </div>
+          <div class="meta">
+            <h3>Salão de Beleza</h3>
+            <p>Vídeo promocional, 2024</p>
+          </div>
+        </div>
+
+        <!-- 8. Trabalho / Faculdade -->
+        <div class="card" data-category="trabalho" data-media='["media/trabalho1.jpg","media/trabalho2.mp4"]'>
+          <div class="thumb">
+            <img src="media/trabalho1.jpg" alt="Projeto de Trabalho/Faculdade">
+            <span class="label">Trabalho/Faculdade</span>
+            <div class="play">▶</div>
+          </div>
+          <div class="meta">
+            <h3>Projeto Acadêmico</h3>
+            <p>Apresentação de pesquisa, 2024</p>
+          </div>
+        </div>
+
+        <!-- 9. Flutuantes -->
+        <div class="card" data-category="flutuantes" data-media='["media/flutuantes1.jpg","media/flutuantes2.mp4"]'>
+          <div class="thumb">
+            <img src="media/flutuantes1.jpg" alt="Vídeo Flutuantes">
+            <span class="label">Flutuantes</span>
+            <div class="play">▶</div>
+          </div>
+          <div class="meta">
+            <h3>Evento Flutuante</h3>
+            <p>Filmagem temática, 2024</p>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <span class="close">&times;</span>
+    <div class="modal-content">
+      <button class="prev">&#10094;</button>
+      <div class="media-container">
+        <img id="modal-img" src="" alt="">
+        <video id="modal-video" controls style="display:none;"></video>
+      </div>
+      <button class="next">&#10095;</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Gabriella Santiago. Todos os direitos reservados.</p>
+    <a href="https://wa.me/5592982151010?text=Ol%C3%A1%2C%20Gabriella!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20fotos%20e%20v%C3%ADdeos%20do%20meu%20evento%2Fprojeto." target="_blank" class="btn-whatsapp">
+      💬 Fazer Orçamento pelo WhatsApp
+    </a>
+    <p class="dev">Desenvolvido por Diego Sena</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
